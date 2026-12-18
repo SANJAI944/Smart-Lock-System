@@ -1,5 +1,9 @@
 # Smart Lock System
 
+[**Open live demo**](https://sanjai944.github.io/demos/lock/)
+
+Try the browser simulation with a temporary passphrase. It resets when you reload.
+
 [Open in Google Colab](https://colab.research.google.com/github/SANJAI944/Smart-Lock-System/blob/main/Smart_Lock_System.ipynb) · [View the notebook](Smart_Lock_System.ipynb)
 
 A Python chatbot by [Sanjai T.](https://sanjai944.github.io/) that simulates a door lock. Each session starts locked. You choose a temporary password and use text commands to check or change the door state.
